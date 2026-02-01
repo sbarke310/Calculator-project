@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+    <h1>Basic Calculator</h1>
+
+    <p>Enter first number:</p>
+    <input type="number" id="num1">
+
+    <p>Enter second number:</p>
+    <input type="number" id="num2">
+
+    <br><br>
+
+    <button onclick="calculate('+')">Add</button>
+    <button onclick="calculate('-')">Subtract</button>
+    <button onclick="calculate('*')">Multiply</button>
+    <button onclick="calculate('/')">Divide</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function calculate(operation) {
+            let num1 = Number(document.getElementById('num1').value);
+            let num2 = Number(document.getElementById('num2').value);
+            let answer;
+
+            if (operation === '+') answer = num1 + num2;
+            if (operation === '-') answer = num1 - num2;
+            if (operation === '*') answer = num1 * num2;
+            if (operation === '/') answer = num1 / num2;
+
+            document.getElementById('result').textContent = 'Result: ' + answer;
+        }
+    </script>
+
+</body>
+</html>
